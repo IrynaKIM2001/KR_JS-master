@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    /*font-weight: <weight>;*/
+    font-style: normal;
+    text-decoration: none;
+    list-style-type: none;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: royalblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+#wrapper{
+    width: 35vw;
+    height: 55vh;
+    background-color: white;
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 50px 30px;
+    gap: 30px;
+    border-radius: 3px;
+}
+#first_row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+    flex-direction: row;
+    gap: 50px;
+}
+.label{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    font-size: 12px;
+}
+input{
+    border: 1px solid #bcbcbd;
+    border-radius: 3px;
+    width: 20vw;
+}
+#test{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+#name_value_pair_list{
+    height: 20vh;
+    border: 1px solid #bcbcbd;
+    border-radius: 3px;
+    width: 20vw;
+
+}
+#button{
+    display: flex;
+    padding: 18px 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+}
+#second_row{
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    flex-direction: row;
+    gap: 50px;
+
+}
+button{
+    padding: 1px 2px;
+    font-size: 14px;
+    border: 1px solid #999;
+    background: linear-gradient(to bottom, #f0f0f0, #dcdcdc);
+    box-shadow: inset 0 1px 0 #fff;
+    border-radius: 3px;
+    cursor: pointer;
+}

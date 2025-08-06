@@ -1,0 +1,13 @@
+@media screen and (max-width: 480px) {
+    #wrapper{
+        width: 15vh;
+        height: 35vh;
+    }
+    button{
+        font-size: 10px;
+    }
+    #first_row, #second_row{
+        display: flex;
+        gap: 10px;
+    }
+}

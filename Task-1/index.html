@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Task-1</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/style_phone.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="wrapper">
+    <h2>Test</h2>
+    <form id="test">
+        <div id="first_row">
+            <div class="label">
+                <label for="name_value_pair">Name/Value Pair</label>
+                <input type="text" id="name_value_pair" name="name_value_pair" placeholder="Name=Value">
+            </div>
+            <button id="add" type="button">Add</button>
+        </div>
+        <div id="second_row">
+            <div class="label">
+            <label for="name_value_pair_list">Name/Value Pair List</label>
+                <ul id="name_value_pair_list"></ul>
+            </div>
+            <div id="button">
+                <button id="sort_name">Sort by Name</button>
+                <button id="sort_value">Sort by Value</button>
+                <button id="delete" type="button">Delete</button>
+            </div>
+
+        </div>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
